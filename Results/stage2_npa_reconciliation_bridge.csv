@@ -1,0 +1,11 @@
+step_order,step_code,step_label,step_type,loan_count,rupee_delta,cumulative_npa,cumulative_pct
+1,FINANCE_REPORTED,Finance Reported (CBS Asset Class),TOTAL,413,300211953.77,300211953.77,3.0806
+2,FIN_STALE_CURED,(-) Cured loans still flagged NPA in CBS,DELTA,2,-2902849.23,297309104.54,3.0508
+3,FIN_MISSED_DPD,(+) Over-90 DPD loans missed by CBS,DELTA,52,18765687.78,316074792.32,3.2434
+4,FIN_MISSED_BRW,(+) RBI Borrower-Rule Contagion missed by Finance,DELTA,70,47183477.07,363258269.39,3.7276
+5,TRUE_RBI_NPA,True Gross NPA (RBI Borrower-Wise),TOTAL,533,363258269.39,363258269.39,3.7276
+6,RISK_IGN_PAY_DIRECT,(+) Risk ignored CASH/UPI/NEFT catch-up (Direct),DELTA,40,54576570.65,417834840.04,4.2876
+7,RISK_IGN_PAY_BRW,(+) Risk ignored catch-up contagion on co-loans,DELTA,9,7836955.85,425671795.89,4.3680
+8,RISK_FALSE_VENDOR,(+) Risk trusted 15 false NAME-only vendor matches,DELTA,15,6952925.64,432624721.53,4.4394
+9,RISK_MISSED_UNMAP,(-) Risk missed 113 unmapped duplicate borrowers,DELTA,6,-1890598.29,430734123.24,4.4200
+10,RISK_REPORTED,Risk Reported (Flawed DPD & Vendor Map),TOTAL,591,430734123.24,430734123.24,4.4200
